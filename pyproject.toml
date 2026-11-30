@@ -29,7 +29,7 @@ dependencies = [
     # Ranges, not pins: uvx/pip resolve these; uv.lock pins CI and dev.
     # fastmcp is capped tightly because auth subclasses its Keycloak and JWT providers.
     "fastmcp>=4.1.0,<4.2",
-    "httpx>=0.28.1,<1",
+    "httpx<1,>=0.28.1",
     "httpx2>=2.13.1,<3",
     "pydantic>=2.11.7,<3",
     "pydantic-settings>=2.10.1,<3",
@@ -48,7 +48,7 @@ dev = [
     "ruff==0.12.2",
     "mypy==1.16.1",
     "pre-commit==4.2.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "langchain-google-genai==2.1.8",
     "langchain_mcp_adapters==0.1.8",
     "langgraph==0.5.4",
